@@ -418,7 +418,6 @@ body:has(dialog[open]){overflow:hidden}
   .suburbs{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
   .suburbs button{font-size:1rem;text-align:center;padding-block:12px}
   #local-check{margin-top:24px}
-  #quote{align-items:start}
   .request-info{max-width:26rem;margin-top:32px}
   .quote-form{margin-top:24px;padding:32px}
   .page h3{font-size:1.875rem;margin-bottom:24px}
