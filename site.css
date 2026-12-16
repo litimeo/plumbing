@@ -42,7 +42,7 @@ em{color:var(--lime);font-style:inherit}
 }
 .lime{background:var(--lime)}
 .action{background:var(--blue);color:white}
-.button.compact{min-height:40px;--depth:4px;padding:8px 14px;font-size:.875rem;border-radius:13px}
+.button.compact{font-size:1rem;min-height:48px;padding-inline:16px}
 .button.square{width:46px;height:46px;min-height:0;padding:0;flex-shrink:0;border-radius:14px;--depth:4px}
 .button:disabled{opacity:.45;cursor:default}
 .panel{color:var(--ink);border:2px solid var(--ink);border-radius:24px;background-color:var(--milk);box-shadow:0 7px 0 var(--shadow);padding:20px;position:relative}
