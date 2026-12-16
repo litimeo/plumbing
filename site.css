@@ -47,7 +47,7 @@ em{color:var(--lime);font-style:inherit}
 .button:disabled{opacity:.45;cursor:default}
 .panel{color:var(--ink);border:2px solid var(--ink);border-radius:24px;background-color:var(--milk);box-shadow:0 7px 0 var(--shadow);padding:20px;position:relative}
 .mascot{position:absolute;pointer-events:none;user-select:none;filter:drop-shadow(0 6px 0 #14283f17);z-index:1}
-.hero{position:relative;overflow:hidden;padding:0 0 72px}
+.hero{position:relative;overflow:hidden;padding:0 0 60px}
 .hero::before{position:absolute;inset:0;content:'';background-image:radial-gradient(circle,#ffffff12 1.6px,transparent 1.8px);background-size:22px 22px;opacity:.8;mask-image:linear-gradient(#000000,transparent 78%);pointer-events:none}
 .bar,.bar-actions,.input-row,.size-row,.review-controls,.rating,.score,.byline,.area-text,.dock{display:flex;align-items:center}
 .bar,.size-row{justify-content:space-between}
@@ -327,7 +327,7 @@ body:has(dialog[open]){overflow:hidden}
   .bar-actions a{display:inline-flex}
   .button.compact{font-size:1rem;min-height:48px;padding-inline:16px}
   .button.menu-toggle,.dock,.handle{display:none}
-  .hero{padding:clamp(20px,4vh,48px) 0 clamp(48px,7vh,88px)}
+  .hero{padding:clamp(20px,4vh,48px) 0 clamp(30px,calc(7vh - 18px),70px)}
   .hero-content{margin:0;display:grid;grid-template-columns:52% 48%;align-items:center}
   .hero-copy{display:contents}
   .availability{font-size:.875rem}
@@ -446,7 +446,7 @@ body:has(dialog[open]){overflow:hidden}
   .bar-actions{gap:8px}
   .button.compact{font-size:.875rem;padding-inline:12px;min-height:44px}
   .hero-art{grid-row:1/5}
-  .hero{padding:20px 0 52px}
+  .hero{padding:20px 0 40px}
   h1{font-size:clamp(4.5rem,min(8.4vw,10vh),6rem)}
   .intro{font-size:1rem}
   .checker{padding:16px}
