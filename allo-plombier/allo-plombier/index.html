@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html lang="fr-MA"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#0d5fbf" name="theme-color"/>
+<meta content="noindex,nofollow" name="robots"/>
+<title>Allo Plombier | Plombiers partout au Maroc</title>
+<meta content="Estimation et devis de plomberie partout au Maroc : fuites, débouchage, chauffe-eau, salle de bain." name="description"/>
+<meta content="Allo Plombier | La plomberie réglée sans tracas" property="og:title"/>
+<meta content="Estimation et devis de plomberie partout au Maroc : fuites, débouchage, chauffe-eau, salle de bain." property="og:description"/>
+<meta content="./assets/logo.webp" property="og:image"/>
+<link href="./assets/wave.webp" rel="icon"/>
+<link as="font" crossorigin="" href="./assets/kanit-extra.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="./assets/dm-sans.woff2" rel="preload" type="font/woff2"/>
+<link as="image" href="./assets/wave.webp" media="(max-width: 819px)" rel="preload"/>
+<link href="./site.css" rel="stylesheet"/>
+<script defer="" src="./site.js"></script>
+</head>
+<body id="top">
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+<symbol id="phone" viewbox="0 0 24 24"><path d="M5 3h3l2 5-2.6 2.25a13 13 0 0 0 6.35 6.35L16 14l5 2v3a2 2 0 0 1-2.15 2C10.27 20.19 3.81 13.73 3 5.15A2 2 0 0 1 5 3Z"></path></symbol>
+<symbol id="left" viewbox="0 0 24 24"><path d="m15 5-7 7 7 7"></path></symbol>
+<symbol id="right" viewbox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></symbol>
+<symbol id="back" viewbox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"></path></symbol>
+<symbol id="plus" viewbox="0 0 24 24"><path d="M4 12h16M12 4v16"></path></symbol>
+<symbol id="tick" viewbox="0 0 24 24"><path d="m5 12 5 5L20 6"></path></symbol>
+<symbol id="spark" viewbox="0 0 48 52"><path d="M24 2Q26 23 46 26Q26 29 24 50Q22 29 2 26Q22 23 24 2Z" fill="currentColor"></path></symbol>
+<symbol id="star" viewbox="0 0 24 24"><path d="m12 1.5 3.26 6.72 7.42 1.05-5.38 5.2 1.26 7.35L12 18.35l-6.56 3.47 1.26-7.35-5.38-5.2 7.42-1.05Z" fill="currentColor" stroke="none"></path></symbol>
+</svg>
+<a class="skip" href="#check">Aller à la vérification du code postal</a>
+<header class="masthead blue scrolled">
+<div class="wrap bar">
+<a aria-label="Allo Plombier, accueil" href="#top"><img alt="Allo Plombier" class="logo" height="410" src="./assets/logo.webp" width="428"/></a>
+<nav aria-label="Page sections" class="wide-nav">
+<a href="#services">Services</a><a href="#finder">Trouver la panne</a><a aria-current="location" href="#price">Tarifs</a>
+<a href="#projects">Réalisations</a><a href="#reviews">Avis</a><a href="#areas">Zones</a><a href="#faq">FAQ</a>
+</nav>
+<div class="bar-actions">
+<button class="button compact" data-call=""><svg aria-hidden="true"><use href="#phone"></use></svg>Appeler</button>
+<a class="button compact lime" href="#quote">Devis gratuit</a>
+<button aria-controls="menu" aria-haspopup="dialog" aria-label="Ouvrir le menu" class="button compact menu-toggle"><span></span></button>
+</div>
+</div>
+</header>
+<dialog aria-label="Menu" class="blue" id="menu">
+<div class="wrap">
+<div class="bar">
+<a aria-label="Allo Plombier, accueil" href="#top"><img alt="Allo Plombier" class="logo" height="410" src="./assets/logo.webp" width="428"/></a>
+<button aria-label="Fermer le menu" autofocus="" class="button compact menu-toggle"><span></span></button>
+</div>
+<nav aria-label="Menu mobile"></nav>
+<a class="button lime" href="#quote">Mon devis gratuit</a>
+</div>
+</dialog>
+<main>
+<section aria-labelledby="headline" class="hero blue">
+<div class="wrap">
+<div class="hero-content">
+<div class="hero-copy">
+<p class="availability"><span></span>Partout au Maroc · Lun. au sam.</p>
+<h1 id="headline">Fuite ?<br/>C’est<br/><em>réglé.</em></h1>
+<p class="intro">Fuites, canalisations bouchées et chauffe-eau. Prix fixe, travail propre, à l’heure.</p>
+<div class="hero-art">
+<img alt="Le plombier Allo Plombier au téléphone" class="mascot wave" fetchpriority="high" height="420" sizes="(min-width: 820px) min(42vw, 555px), min(44vw, 260px)" src="./assets/wave.webp" width="374"/>
+<svg aria-hidden="true" class="spark"><use href="#spark"></use></svg>
+<svg aria-hidden="true" class="spark"><use href="#spark"></use></svg>
+<svg aria-hidden="true" class="spark"><use href="#spark"></use></svg>
+</div>
+</div>
+<div class="check-wrap">
+<form class="panel checker" id="check" novalidate="">
+<div><h2><label for="postcode">On passe chez vous ?</label></h2>
+<p class="note">Entrez votre code postal. Deux secondes suffisent.</p></div>
+<div class="input-row">
+<input aria-describedby="postcode-error" autocomplete="postal-code" id="postcode" inputmode="numeric" maxlength="5" placeholder="20000" required=""/>
+<button class="button lime" type="submit">Vérifier</button>
+</div>
+<p class="error" hidden="" id="postcode-error" role="alert"></p>
+<div hidden="" id="area-result">
+<div class="area-text" role="status">
+<img alt="" height="80" loading="lazy" src="./assets/pin.webp" width="100"/>
+<div><h3 id="area-title"></h3><p id="area-detail"></p></div>
+</div>
+<a class="button action" href="#quote">Mon devis gratuit</a>
+</div>
+</form>
+<a class="rating" href="#reviews"><img alt="" height="22" src="./assets/logo.webp" width="23"/><span aria-label="Five stars" class="stars"><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg></span><span><strong>4.9</strong> sur 212 avis</span></a>
+</div>
+</div>
+</div>
+</section>
+<div class="sheet">
+<div aria-hidden="true" class="handle"></div>
+<div class="ticker"><div class="belt"><div><span>Prix fixes</span><span>Visite gratuite</span><span>Partout au Maroc</span><span>Ouvert le samedi</span><span>Travail propre</span><span>Devis clair</span></div></div></div>
+<section aria-labelledby="jobs-title" class="wrap block services" id="services">
+<div class="section-head">
+<span class="eyebrow">Nos services</span>
+<h2 id="jobs-title">Choisissez.<br/><b>On <mark>répare.</mark></b></h2>
+<img alt="" class="mascot walk" height="411" src="./assets/walk.webp" width="405"/>
+<p class="sub">Un robinet qui fuit ou toute la salle de bain : la même équipe du début à la fin. Choisissez pour voir le prix.</p>
+</div>
+<div aria-label="Services de plomberie" class="rail" role="group"></div>
+</section>
+<section aria-labelledby="finder-title" class="finder" id="finder">
+<div class="wrap">
+<div class="finder-title">
+<span class="eyebrow">Trouver la panne</span>
+<h2 id="finder-title">Où est le<br/><b><mark>problème ?</mark></b></h2>
+<p class="sub">Touchez un endroit de la maison pour trouver le bon service.</p>
+</div>
+<div aria-label="La plomberie chez vous" class="house" role="group">
+<img alt="Coupe d’une maison : salle de bain, cuisine, buanderie et chauffe-eau" height="560" loading="lazy" src="./assets/house.svg" width="800"/>
+</div>
+<div class="finding panel">
+<div aria-atomic="true" aria-live="polite">
+<h3 id="problem">Water under the trough?</h3>
+<p id="advice">Does the water appear after a wash, or is it there all day? That clue helps us track the leak to a supply pipe or waste connection.</p>
+</div>
+<a class="button lime" href="#price" id="estimate-link">Price a leak repair</a>
+</div>
+</div>
+</section>
+<section aria-labelledby="price-title" class="wrap block" id="price">
+<span class="eyebrow">Tarifs</span>
+<h2 id="price-title">Un prix en<br/><b><mark>dix secondes.</mark></b></h2>
+<p class="sub">Choisissez un service et déplacez le curseur pour voir le prix évoluer.</p>
+<div class="panel calculator blue">
+<img alt="" class="mascot clipboard" height="444" loading="lazy" src="./assets/clipboard.webp" width="328"/>
+<div class="price-inputs">
+<p class="caption" id="type-label">Le service</p>
+<div aria-labelledby="type-label" class="choice-list" role="group"></div>
+<label class="caption" for="size" id="size-label">Tank capacity</label>
+<div class="size-row"><output for="size" id="size-value">160 L</output><span id="size-detail">Storage replacement</span></div>
+<input aria-valuetext="160 L" id="size" max="6" min="1" style="--fill: 40%;" type="range" value="2"/>
+</div>
+<div class="estimate">
+<h3 id="bill-title">Hot water</h3>
+<dl class="bill"><div><dt>Site visit</dt><dd>Free</dd></div><div><dt>160 L tank replacement</dt><dd>$1,550</dd></div></dl>
+<p>Coût estimé de vos travaux</p>
+<output for="size" id="total">$1,550</output>
+<a class="button lime" href="#quote" id="exact">Obtenir mon prix exact</a>
+<p class="fine">Le prix fixe est confirmé lors de la visite gratuite.</p>
+</div>
+</div>
+</section>
+<section aria-labelledby="steps-title" class="block wrap" id="process">
+<span class="eyebrow">Comment ça marche</span>
+<h2 id="steps-title"><span>Le</span> <span>prix</span> <span>connu</span><br/><b><span>avant</span> <span>de</span> <mark><span>commencer.</span></mark></b></h2>
+<ol class="steps">
+<li><div><h3>Visite gratuite</h3><p>Montrez-nous le problème. On regarde et on vous explique les options.</p></div></li>
+<li><div><h3>Prix fixe</h3><p>Pièces et main-d’œuvre chiffrées avant votre accord.</p></div></li>
+<li><div><h3>On répare</h3><p>On apporte les pièces, on travaille et on teste avec vous.</p></div></li>
+<li><div><h3>Tout est en ordre</h3><p>On range, on nettoie et on emporte l’ancien matériel.</p></div></li>
+</ol>
+</section>
+<section aria-labelledby="project-title" class="work" id="projects">
+<div class="wrap">
+<span class="eyebrow">Chantiers récents</span>
+<h2 id="project-title">Tout juste <b>prix <mark>terminés.</mark></b></h2>
+<div class="projects"></div>
+</div>
+</section>
+<section aria-labelledby="review-title" class="blue reviews" id="reviews">
+<div class="wrap split">
+<img alt="" class="mascot cheer" height="458" loading="lazy" src="./assets/cheer.webp" width="369"/>
+<div>
+<span class="eyebrow">Avis</span>
+<h2 id="review-title">Vos voisins<br/><em>en parlent.</em></h2>
+<div class="score"><img alt="" height="23" src="./assets/logo.webp" width="24"/><strong>4.9</strong><span aria-label="Five stars" class="stars"><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg></span>212 avis</div>
+</div>
+<div aria-label="Reviews carousel" class="deck" role="region">
+<div class="stack">
+<article aria-atomic="true" aria-live="polite" class="panel review">
+<span aria-label="Five stars" class="stars"><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg></span>
+<blockquote>“The tap used to wake me up at night. They fixed it in one visit and even put everything back under the sink.”</blockquote>
+<div class="byline"><span class="initial" style="background-color: rgb(19, 44, 250);">H</span><div><strong>Hannah P.</strong><p>North Perth · 2 weeks ago</p></div><img alt="" height="23" src="./assets/logo.webp" width="24"/></div>
+</article>
+</div>
+<div class="review-controls">
+<button aria-label="Avis précédent" class="button lime square" data-slide="-1"><svg><use href="#left"></use></svg></button>
+<span id="position">1 / 5</span>
+<button aria-label="Avis suivant" class="button lime square" data-slide="1"><svg><use href="#right"></use></svg></button>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="areas-title" class="wrap block split" id="areas">
+<div>
+<span class="eyebrow">Zones desservies</span>
+<h2 id="areas-title">Près de<br/><b>chez <mark>vous ?</mark></b></h2>
+<p class="sub">Nous intervenons partout au Maroc du lundi au samedi, de 8h à 18h. Choisissez une ville ou entrez votre code postal.</p>
+<div aria-hidden="true" class="van">
+<img alt="" height="260" loading="lazy" src="./assets/perth.svg" width="640"/>
+<img alt="" height="410" loading="lazy" src="./assets/logo.webp" width="428"/>
+</div>
+</div>
+<div class="districts">
+<h3>Votre ville</h3>
+<div aria-label="Villes" class="suburbs" role="group"></div>
+<form id="local-check" novalidate="">
+<div class="input-row">
+<input aria-describedby="local-error" aria-label="Code postal de votre ville" autocomplete="postal-code" id="local-code" inputmode="numeric" maxlength="5" placeholder="Code postal" required=""/>
+<button class="button lime" type="submit">Vérifier</button>
+</div>
+<p class="error" hidden="" id="local-error" role="alert"></p>
+<div hidden="" id="local-result">
+<p role="status"></p>
+<a href="#quote">Mon devis gratuit</a>
+</div>
+</form>
+</div>
+</section>
+<section aria-labelledby="quote-title" class="wrap block split" id="quote">
+<div>
+<span class="eyebrow">Visite gratuite</span>
+<h2 id="quote-title">Trois clics pour<br/><b>un <mark>devis gratuit.</mark></b></h2>
+<p class="sub">Dites-nous quoi et quand. Vous pouvez tout vérifier avant de terminer.</p>
+<div class="request-info">
+<h3>Avant notre passage</h3>
+<ul>
+<li>Notez où est le problème et depuis quand.</li>
+<li>Gardez une photo si le problème n’est pas permanent.</li>
+<li>Matériel déjà choisi ? Gardez les références pour vérifier la compatibilité.</li>
+</ul>
+</div>
+</div>
+<form class="panel quote-form" id="request" novalidate="">
+<img alt="" class="mascot tap" height="438" loading="lazy" src="./assets/tap.webp" width="428"/>
+<div aria-label="Quote form" aria-valuemax="3" aria-valuemin="1" aria-valuenow="1" class="track" role="progressbar"><span></span></div>
+<div class="page">
+<h3 tabindex="-1">Que faut-il faire ?</h3>
+<div class="options" id="job-options"></div>
+</div>
+<div class="page" hidden="">
+<p class="job-recap"></p>
+<h3 tabindex="-1">Pour quand ?</h3>
+<div class="options" id="timing-options"></div>
+<button aria-label="Retour aux services" class="button square return" type="button"><svg><use href="#back"></use></svg></button>
+</div>
+<div class="page" hidden="">
+<p class="job-recap"></p>
+<h3 tabindex="-1">Vos coordonnées</h3>
+<p class="demo-note">Démo : vos informations servent uniquement à l’aperçu. Rien n’est envoyé.</p>
+<div class="fields">
+<input aria-label="Votre nom" autocomplete="name" maxlength="80" name="customer" placeholder="Votre nom" required=""/>
+<input aria-label="Numéro de téléphone" autocomplete="tel" maxlength="24" name="phone" placeholder="Numéro de téléphone" required="" type="tel"/>
+<input aria-label="Quote postcode" autocomplete="postal-code" inputmode="numeric" maxlength="5" name="area" placeholder="CODE POSTAL" required=""/>
+</div>
+<p class="error" hidden="" role="alert"></p>
+<div class="input-row">
+<button aria-label="Retour au délai" class="button square return" type="button"><svg><use href="#back"></use></svg></button>
+<button class="button action" type="submit">Vérifier ma demande</button>
+</div>
+</div>
+<div class="page summary" hidden="">
+<h3 tabindex="-1">Votre demande de devis</h3>
+<p id="recap"></p>
+<p>Aucune demande envoyée ni visite réservée.</p>
+<button class="button action" id="restart" type="button">Recommencer</button>
+</div>
+</form>
+</section>
+<section aria-labelledby="faq-title" class="wrap block split" id="faq">
+<div><span class="eyebrow">Réponses rapides</span><h2 id="faq-title">Bonnes<br/><b><mark>questions.</mark></b></h2></div>
+<div class="questions">
+<details name="faq"><summary>La visite est-elle vraiment gratuite ?</summary><p>Oui. On examine, on explique et on remet un devis écrit. Seuls les travaux acceptés sont facturés.</p></details>
+<details name="faq"><summary>Quand pouvez-vous commencer ?</summary><p><a href="#areas">Vérifiez votre code postal</a> pour une proposition de visite. La date des travaux est fixée après le devis.</p></details>
+<details name="faq"><summary>Le prix peut-il changer ?</summary><p>Le curseur donne une estimation. Le devis écrit couvre les travaux convenus. Tout ajout est chiffré à part, avec votre accord.</p></details>
+<details name="faq"><summary>Emportez-vous l’ancien matériel ?</summary><p>Oui, et nous nettoyons. Vous voulez garder une pièce ? Dites-le-nous.</p></details>
+<details name="faq"><summary>Puis-je fournir mes robinets ?</summary><p>Oui. Préparez les références pour la visite, nous chiffrons la pose.</p></details>
+<details name="faq"><summary>Que couvre l’estimation salle de bain ?</summary><p>La plomberie des équipements choisis. Baignoire, lavabo et douche comptent pour trois. Carrelage, meubles et équipements sont à part.</p></details>
+<details name="faq"><summary>Deux travaux en une visite ?</summary><p>Montrez-nous les deux. Chacun est chiffré séparément.</p></details>
+<details name="faq"><summary>Venez-vous le samedi ?</summary><p>Oui, de 8h à 18h. Précisez-le à la prise de rendez-vous.</p></details>
+<details name="faq"><summary>Ma ville n’est pas listée. Et maintenant ?</summary><p>Les villes affichées sont des exemples. Entrez votre code postal dans la <a href="#areas">vérification de zone</a> pour savoir si nous venons chez vous.</p></details>
+</div>
+</section>
+</div>
+</main>
+<footer class="blue">
+<div class="wrap">
+<a aria-label="Back to top" href="#top"><img alt="Allo Plombier" class="footer-logo" height="410" loading="lazy" src="./assets/logo.webp" width="428"/></a>
+<h2>Prêts quand <em>vous l’êtes.</em></h2>
+<div class="foot-actions">
+<a class="button lime" href="#quote">Mon devis gratuit</a>
+<button class="button" data-call="">Appeler 05 XX XX XX XX</button>
+</div>
+<p>Allo Plombier · Lun. au sam., 8h à 18h<br/>Partout au Maroc</p>
+<nav aria-label="Explorer Allo Plombier" class="foot-links"></nav>
+<div class="legal"><button data-info="privacy">Confidentialité</button><button data-info="terms">Conditions</button><a href="#top">Haut de page</a></div>
+</div>
+</footer>
+<aside aria-label="Quick contact" class="dock" inert="">
+<button class="button" data-call="">Appeler</button>
+<a class="button lime" href="#quote">Mon devis gratuit</a>
+</aside>
+<dialog aria-labelledby="dialog-title" class="panel" id="detail">
+<button aria-label="Fermer" class="button square close"><svg><use href="#plus"></use></svg></button>
+<img alt="The Trigg Outdoor Shower" id="dialog-image" src="./assets/trigg.webp"/>
+<div class="dialog-content">
+<span class="eyebrow" id="dialog-label">Hot water &amp; drainage</span>
+<h2 id="dialog-title">The Trigg Outdoor Shower</h2>
+<p id="dialog-text">A family wanted somewhere to rinse off after the beach. We ran hot and cold water to the courtyard, concealed the supply behind the timber and fitted an overhead shower.</p>
+<a class="button lime" href="#quote" id="dialog-action">Mon devis gratuit</a>
+</div>
+</dialog>
+</body></html>
